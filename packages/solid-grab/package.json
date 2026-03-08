@@ -1,0 +1,45 @@
+{
+  "name": "solid-grab",
+  "version": "0.1.0",
+  "description": "Select context for coding agents directly from your website — SolidJS wrapper",
+  "keywords": ["agent", "context", "grab", "solid", "solidjs"],
+  "license": "MIT",
+  "author": {
+    "name": "Aiden Bai",
+    "email": "aiden@million.dev"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": ["dist", "package.json", "README.md"],
+  "scripts": {
+    "build": "tsup"
+  },
+  "dependencies": {
+    "react-grab": "workspace:*"
+  },
+  "peerDependencies": {
+    "solid-js": ">=1.7.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-typescript": "^7.28.5",
+    "babel-preset-solid": "^1.9.10",
+    "esbuild-plugin-babel": "^0.2.3",
+    "solid-js": "^1.9.10",
+    "tsup": "^8.2.4"
+  }
+}
